@@ -1,0 +1,471 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Eco E-Waste Manager</title>
+
+<link rel="stylesheet" href="style.css">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+</head>
+
+<body>
+
+<header>
+
+<div class="logo">
+
+<img src="images/logo.png">
+
+<div>
+
+<h2>Eco E-Waste Manager</h2>
+
+<p>Reduce • Reuse • Recycle</p>
+
+</div>
+
+</div>
+
+</header>
+
+<nav>
+
+<button onclick="showScreen('home')"><i class="fa fa-house"></i><br>Home</button>
+
+<button onclick="showScreen('about')"><i class="fa fa-circle-info"></i><br>About</button>
+
+<button onclick="showScreen('manage')"><i class="fa fa-recycle"></i><br>Manage</button>
+
+<button onclick="showScreen('collection')"><i class="fa fa-box"></i><br>Collection</button>
+
+<button onclick="showScreen('reward')"><i class="fa fa-award"></i><br>Rewards</button>
+
+<button onclick="showScreen('tips')"><i class="fa fa-leaf"></i><br>Tips</button>
+
+<button onclick="showScreen('contact')"><i class="fa fa-phone"></i><br>Help</button>
+
+</nav>
+
+<!-- HOME -->
+
+<section class="screen active" id="home">
+
+<div class="hero">
+
+<img src="images/hero.jpg" class="heroImage">
+
+<div class="overlay">
+
+<h1>Eco E-Waste Manager</h1>
+
+<p>
+
+Protect the Earth by recycling your electronic waste responsibly.
+
+</p>
+
+<button onclick="showScreen('about')">
+
+Start Exploring
+
+</button>
+
+</div>
+
+</div>
+
+<div class="stats">
+
+<div class="statCard">
+
+<h2>62 M+</h2>
+
+<p>Tonnes of E-Waste Generated Every Year</p>
+
+</div>
+
+<div class="statCard">
+
+<h2>22%</h2>
+
+<p>Properly Recycled</p>
+
+</div>
+
+<div class="statCard">
+
+<h2>100%</h2>
+
+<p>Everyone Can Help</p>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- ABOUT -->
+
+<section class="screen" id="about">
+
+<h2>About E-Waste</h2>
+
+<img src="images/ewaste.jpg" class="banner">
+
+<div class="card">
+
+<h3>What is E-Waste?</h3>
+
+<p>
+
+Electronic waste (E-Waste) includes discarded electronic devices that are no longer useful.
+
+</p>
+
+<h3>Examples</h3>
+
+<div class="grid">
+
+<div class="item">📱 Mobile Phones</div>
+
+<div class="item">💻 Laptops</div>
+
+<div class="item">⌨️ Keyboards</div>
+
+<div class="item">🔋 Batteries</div>
+
+<div class="item">🔌 Chargers</div>
+
+<div class="item">📺 Television</div>
+
+<div class="item">🖨 Printers</div>
+
+<div class="item">🎧 Headphones</div>
+
+</div>
+
+<h3>Why is E-Waste Harmful?</h3>
+
+<ul>
+
+<li>Pollutes soil</li>
+
+<li>Contaminates groundwater</li>
+
+<li>Releases toxic chemicals</li>
+
+<li>Harms animals and plants</li>
+
+<li>Causes serious health problems</li>
+
+<li>Increases landfill waste</li>
+
+</ul>
+
+</div>
+
+</section>
+
+<!-- MANAGE -->
+
+<section class="screen" id="manage">
+
+<h2>Managing E-Waste at Home</h2>
+
+<img src="images/manage.jpg" class="banner">
+
+<div class="cards">
+
+<div class="tipCard">
+
+<i class="fa fa-screwdriver-wrench"></i>
+
+<h3>Repair</h3>
+
+<p>Repair instead of throwing away.</p>
+
+</div>
+
+<div class="tipCard">
+
+<i class="fa fa-repeat"></i>
+
+<h3>Reuse</h3>
+
+<p>Reuse electronic items whenever possible.</p>
+
+</div>
+
+<div class="tipCard">
+
+<i class="fa fa-hand-holding-heart"></i>
+
+<h3>Donate</h3>
+
+<p>Donate working devices.</p>
+
+</div>
+
+<div class="tipCard">
+
+<i class="fa fa-recycle"></i>
+
+<h3>Recycle</h3>
+
+<p>Use authorised recycling centres.</p>
+
+</div>
+
+<div class="tipCard">
+
+<i class="fa fa-battery-half"></i>
+
+<h3>Batteries</h3>
+
+<p>Keep batteries separate.</p>
+
+</div>
+
+<div class="tipCard">
+
+<i class="fa fa-fire"></i>
+
+<h3>Never Burn</h3>
+
+<p>Burning e-waste releases poisonous gases.</p>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- COLLECTION -->
+
+<section class="screen" id="collection">
+
+<h2>E-Waste Collection</h2>
+
+<img src="images/pickup.jpg" class="banner">
+
+<div class="card">
+
+<input id="name" placeholder="Full Name">
+
+<input id="phone" placeholder="Phone Number">
+
+<select id="type">
+
+<option>Mobile Phone</option>
+
+<option>Laptop</option>
+
+<option>Battery</option>
+
+<option>Keyboard</option>
+
+<option>Monitor</option>
+
+<option>Charger</option>
+
+<option>Other</option>
+
+</select>
+
+<input type="number" id="quantity" placeholder="Quantity">
+
+<textarea id="address" rows="5"
+placeholder="Pickup Address"></textarea>
+
+<button onclick="submitForm()">
+
+Submit Collection Request
+
+</button>
+
+<div id="message"></div>
+
+</div>
+
+</section>
+
+<!-- REWARD -->
+
+<section class="screen" id="reward">
+
+<h2>Reward System</h2>
+
+<img src="images/reward.jpg" class="banner">
+
+<div class="rewardGrid">
+
+<div class="rewardBox">
+
+⭐
+
+<h3>5 Items</h3>
+
+<p>50 Reward Points</p>
+
+</div>
+
+<div class="rewardBox">
+
+🥉
+
+<h3>10 Items</h3>
+
+<p>Bronze Badge</p>
+
+</div>
+
+<div class="rewardBox">
+
+🥈
+
+<h3>20 Items</h3>
+
+<p>Silver Badge</p>
+
+</div>
+
+<div class="rewardBox">
+
+🏆
+
+<h3>30+ Items</h3>
+
+<p>Gold Badge</p>
+
+</div>
+
+</div>
+
+<div class="card">
+
+<h3>Check Your Reward</h3>
+
+<input type="number" id="items"
+placeholder="Enter number of donated items">
+
+<button onclick="reward()">
+
+Check Reward
+
+</button>
+
+<h2 id="rewardResult"></h2>
+
+</div>
+
+</section>
+
+<!-- TIPS -->
+
+<section class="screen" id="tips">
+
+<h2>Awareness Tips</h2>
+
+<img src="images/tips.jpg" class="banner">
+
+<div class="card">
+
+<ol>
+
+<li>Repair before replacing electronics.</li>
+
+<li>Donate working devices.</li>
+
+<li>Buy energy-efficient products.</li>
+
+<li>Separate batteries from household waste.</li>
+
+<li>Delete personal data before recycling.</li>
+
+<li>Use authorised recycling centres.</li>
+
+<li>Reduce unnecessary gadget purchases.</li>
+
+<li>Teach children about recycling.</li>
+
+<li>Join community collection drives.</li>
+
+<li>Encourage friends to recycle.</li>
+
+</ol>
+
+</div>
+
+</section>
+
+<!-- CONTACT -->
+
+<section class="screen" id="contact">
+
+<h2>Contact & Help</h2>
+
+<img src="images/contact.jpg" class="banner">
+
+<div class="card">
+
+<h3>Yadavindra Public School</h3>
+
+<p>
+
+📍 Patiala, Punjab - 147001
+
+</p>
+
+<p>
+
+🌐 www.ypspatiala.com
+
+</p>
+
+<p>
+
+📧 eco@ypspatiala.com
+
+</p>
+
+<hr>
+
+<h2>
+
+🌍 Together We Can Save the Environment
+
+</h2>
+
+<p>
+
+Thank you for helping keep our planet clean.
+
+</p>
+
+</div>
+
+</section>
+
+<footer>
+
+© 2026 Eco E-Waste Manager | Save Earth 🌿
+
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+
+</html>
